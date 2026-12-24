@@ -1,6 +1,6 @@
 # Panorama Stitching using Feature Matching
 
-CSE438 Digital Image Processing term project: stitching overlapping photos into one panorama with OpenCV.
+CSE438 Digital Image Processing term project: stitching overlapping photos into one panorama with OpenCV.  Team project (3 members).
 
 ## Pipeline
 1. Feature detection (SIFT or ORB)
